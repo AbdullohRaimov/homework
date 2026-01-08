@@ -1,0 +1,11 @@
+.parent {
+  padding: 40px;
+  background: #f6f2ee;
+}
+
+.cards {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
